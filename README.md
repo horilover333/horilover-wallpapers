@@ -1,6 +1,6 @@
 # horilover-wallpapers
 
-Wallpaper collection for **[horilover-niri-dots](https://github.com)** (15 wallpapers).
+Wallpaper collection for **[horilover-niri-dots](https://github.com/horilover333/horilover-niri-dots)** (15 wallpapers).
 
 ## Quick Install
 
